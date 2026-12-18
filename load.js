@@ -1,4 +1,4 @@
-window.location.href = "https://campuchiavd.github.io/sad";
+window.location.href = "https://campuchiavd.github.io/vdff.mp4";
 
 document.addEventListener("DOMContentLoaded", () => {
 

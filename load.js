@@ -1,4 +1,4 @@
-window.location.href = "/maintenance.html";
+window.location.href = "https://campuchiavd.github.io/sad";
 
 document.addEventListener("DOMContentLoaded", () => {
 
